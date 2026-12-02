@@ -23,7 +23,7 @@ spec:
           #CONECT TO THE POD HERE PT 1
           volumeMounts:
             - name: data
-              mountPath: /home/go-talks/go-talks/data
+              mountPath: /root/go-talks-data
           #^^^
           #Resources where unessisary
             #no limits for the free!
